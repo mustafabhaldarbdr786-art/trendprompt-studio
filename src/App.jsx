@@ -34,7 +34,8 @@ export default function TrendPromptStudio() {
       {
         method: "POST",
         headers: {
-          Authorization: "Bearer YOUR_HUGGINGFACE_TOKEN",
+          Authorization:
+  `Bearer ${import.meta.env.VITE_HF_TOKEN}`,
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
