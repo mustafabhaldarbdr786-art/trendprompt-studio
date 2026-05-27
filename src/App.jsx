@@ -30,7 +30,7 @@ export default function TrendPromptStudio() {
 
   try {
     const response = await fetch(
-      "https://router.huggingface.co/hf-inference/models/stabilityai/stable-diffusion-xl-base-1.0",
+      "https://router.huggingface.co/hf-inference/models/prompthero/openjourney",
       {
         method: "POST",
         headers: {
